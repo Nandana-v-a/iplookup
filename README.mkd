@@ -1,0 +1,49 @@
+# IP Lookup
+
+> Lightweight single-file web utility to detect and copy your public IPv4 or IPv6 address instantly.
+
+[![HTML5](https://img.shields.io/badge/HTML5-Single%20File-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![API](https://img.shields.io/badge/API-ipify%20IPv4%2FIPv6-047857?style=flat-square)](https://www.ipify.org/)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-None-0F766E?style=flat-square)](#usage)
+
+---
+
+## Overview
+
+**IP Lookup** is a minimal, zero-dependency browser utility that automatically queries the public `api64.ipify.org` endpoint on load and displays the client's current public IP address (supporting both IPv4 and IPv6) with one-click clipboard copy.
+
+---
+
+## Features
+
+- **Instant Detection** — Automatically fetches the public IP address via `https://api64.ipify.org?format=json` on page load.
+- **One-Click Copy** — Copies the displayed IP address using `navigator.clipboard.writeText` with visual confirmation feedback.
+- **Graceful Error Handling** — Displays a clear fallback message if the network request fails or is blocked.
+- **Self-Contained** — Entire UI, styling, and JavaScript bundled in a single `index.html` file with zero build step.
+
+---
+
+## Project Structure
+
+```text
+iplookup/
+└── index.html    # Complete HTML, CSS, ipify fetch client, and clipboard utility
+```
+
+---
+
+## Usage
+
+```bash
+git clone https://github.com/Nandana-v-a/iplookup.git
+cd iplookup
+```
+
+Open `index.html` directly in any modern web browser.
+
+---
+
+## Author
+
+**Nandan V A** — Software Engineer · Cybersecurity & AI Builder  
+[Portfolio](https://nandana-v-a.github.io/) · [GitHub](https://github.com/Nandana-v-a) · [LinkedIn](https://www.linkedin.com/in/nandana-v-a-428101231/)
